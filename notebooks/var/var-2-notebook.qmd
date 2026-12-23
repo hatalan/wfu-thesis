@@ -120,7 +120,7 @@ stan_data <- list(
 )
 
 mod <- cmdstan_model(
-  "models/var-2.stan",
+  "models/var-2-normal.stan",
   stanc_options = list("O1", "warn-pedantic" = TRUE)
 )
 
@@ -169,7 +169,7 @@ stan_data_hier <- list(
 )
 
 mod_hier <- cmdstan_model(
-  "models/var-2-hierarchical.stan",
+  "models/var-2-hierarchical-minnesota.stan",
   stanc_options = list("O1", "warn-pedantic" = TRUE)
 )
 
